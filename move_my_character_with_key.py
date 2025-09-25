@@ -1,5 +1,6 @@
 from pico2d import *
 
+#완성
 
 open_canvas()
 back_ground = load_image('TUK_GROUND.png')
