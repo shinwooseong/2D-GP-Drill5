@@ -11,6 +11,16 @@ x,y = 400, 300
 dir_x, dir_y = 0, 0
 running = True
 
+# 프레임 튜플 만들기
+
+frame_width = character.w // 4
+frame_height = character.h // 4
+
+frame_rects = []
+
+
+
+
 def handle_events():
     global running, dir_x, dir_y
     # 상하좌우 키보드 키 구현
