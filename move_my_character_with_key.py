@@ -57,6 +57,10 @@ while running:
     x += dir_x * 5
     y += dir_y * 5
 
+    # 안 움직일 때, 즉 dir_x,dir_y가 0일 때 idle
+    if dir_x == 0 and dir_y == 0:
+        state = 'idle'
+
     if x<30:
         x = 30
     elif x > 770:
