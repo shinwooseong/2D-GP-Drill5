@@ -38,10 +38,12 @@ def handle_events():
                 dir_y += 1
 
 
-
-
 while running:
     handle_events()
+    x += dir_x * 5
+    y += dir_y * 5
+
+
 
 close_canvas()
 
