@@ -74,6 +74,12 @@ while running:
 
     back_ground.draw(400,300)
 
+    if state == 'idle':
+        row = 0 if direction == 'right' else 1
+    else:
+        row = 2 if direction == 'right' else 3
+
+
 
     delay(0.05)
 
