@@ -13,10 +13,10 @@ running = True
 
 # 프레임 튜플 만들기
 
-frame_width = character.w // 4
+frame_width = character.w // 10
 frame_height = character.h // 4
 
-frame_rects = []
+
 
 
 
