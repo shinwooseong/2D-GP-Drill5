@@ -13,13 +13,13 @@ running = True
 
 # 프레임 튜플 만들기
 
-frame_width = character.w // 10
+frame_width = character.w // 8
 frame_height = character.h // 4
 frame = 0
 
 # 캐릭터 가만있는 상태
 state = 'idle'
-direction = 1  # 1: 오른쪽, -1: 왼쪽
+direction = 'right'
 
 
 
@@ -33,10 +33,10 @@ def handle_events():
         elif event.type == SDL_KEYDOWN:
             if event.key == SDLK_RIGHT:
                 dir_x += 1
-                direction = 1
+                direction = 'right'
             elif event.key == SDLK_LEFT:
                 dir_x -= 1
-                direction = -1
+                direction = 'left'
             elif event.key == SDLK_UP:
                 dir_y += 1
             elif event.key == SDLK_DOWN:
@@ -60,6 +60,8 @@ while running:
     # 안 움직일 때, 즉 dir_x,dir_y가 0일 때 idle
     if dir_x == 0 and dir_y == 0:
         state = 'idle'
+    else:
+        state = 'run'
 
     if x<30:
         x = 30
@@ -71,8 +73,8 @@ while running:
         y = 560
 
     back_ground.draw(400,300)
-    character.draw(x,y)
-    update_canvas()
+
+
     delay(0.05)
 
 
