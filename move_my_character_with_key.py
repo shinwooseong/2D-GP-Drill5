@@ -79,7 +79,13 @@ while running:
     else:
         row = 2 if direction == 'right' else 3
 
+    fx = frame * frame_width
+    fy = character.h - (row + 1) * frame_height
 
+    character.clip_draw(fx, fy, frame_width, frame_height, x, y)
+
+    update_canvas()
+    frame = (frame + 1) % 8
 
     delay(0.05)
 
