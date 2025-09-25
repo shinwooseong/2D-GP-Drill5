@@ -24,7 +24,7 @@ direction = 1  # 1: 오른쪽, -1: 왼쪽
 
 
 def handle_events():
-    global running, dir_x, dir_y
+    global running, dir_x, dir_y, direction
     # 상하좌우 키보드 키 구현
     events = get_events()
     for event in events:
@@ -33,8 +33,10 @@ def handle_events():
         elif event.type == SDL_KEYDOWN:
             if event.key == SDLK_RIGHT:
                 dir_x += 1
+                direction = 1
             elif event.key == SDLK_LEFT:
                 dir_x -= 1
+                direction = -1
             elif event.key == SDLK_UP:
                 dir_y += 1
             elif event.key == SDLK_DOWN:
