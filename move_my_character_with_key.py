@@ -52,7 +52,6 @@ while running:
     elif y > 560:
         y = 560
 
-    close_canvas()
     back_ground.draw(400,300)
     character.draw(x,y)
     update_canvas()
