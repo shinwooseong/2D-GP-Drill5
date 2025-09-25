@@ -67,8 +67,8 @@ while running:
         x = 30
     elif x > 770:
         x = 770
-    if y <75:
-        y = 75
+    if y < 40:
+        y = 40
     elif y > 560:
         y = 560
 
