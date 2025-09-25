@@ -15,9 +15,11 @@ running = True
 
 frame_width = character.w // 10
 frame_height = character.h // 4
+frame = 0
 
-
-
+# 캐릭터 가만있는 상태
+state = 'idle'
+direction = 1  # 1: 오른쪽, -1: 왼쪽
 
 
 
