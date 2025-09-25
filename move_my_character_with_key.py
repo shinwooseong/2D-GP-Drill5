@@ -43,6 +43,20 @@ while running:
     x += dir_x * 5
     y += dir_y * 5
 
+    if x<30:
+        x = 30
+    elif x > 770:
+        x = 770
+    if y <75:
+        y = 75
+    elif y > 560:
+        y = 560
+
+    close_canvas()
+    back_ground.draw(400,300)
+    character.draw(x,y)
+    update_canvas()
+    delay(0.05)
 
 
 close_canvas()
